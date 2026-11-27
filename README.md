@@ -11,6 +11,9 @@
 
   <!-- CONTATOS / SOCIAL BADGES -->
   <p align="center">
+    <a href="https://danilomartinsmerlo.github.io/portfolio/" target="_blank">
+      <img src="https://img.shields.io/badge/Portf%C3%B3lio-7B2CBF?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfólio" />
+    </a>
     <a href="https://www.linkedin.com/in/danilo-martins-merlo-381b76228/" target="_blank">
       <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
     </a>
