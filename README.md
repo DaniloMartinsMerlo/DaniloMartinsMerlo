@@ -1,10 +1,10 @@
 <!-- HEADER BANNER -->
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:7b2cbf,100:00f5d4&height=200&section=header&text=Danilo%20Martins%20Merlo&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Engenharia%20da%20Computa%C3%A7%C3%A3o%20%E2%80%A2%20Rob%C3%B3tica%20%E2%80%A2%20Full%20Stack%20%E2%80%A2%20IA&descAlignY=58&descSize=18" alt="Header Banner - Danilo Martins Merlo" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:7b2cbf,100:00f5d4&height=200&section=header&text=Danilo%20Martins%20Merlo&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Engenharia%20de%20Computa%C3%A7%C3%A3o%20%E2%80%A2%20Rob%C3%B3tica%20%E2%80%A2%20Full%20Stack%20%E2%80%A2%20IA&descAlignY=58&descSize=18" alt="Header Banner - Danilo Martins Merlo" />
 
   <!-- TYPING SVG -->
   <a href="https://github.com/DaniloMartinsMerlo">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3500&pause=1000&color=00F5D4&center=true&vCenter=true&width=780&lines=Ol%C3%A1!+Eu+sou+o+Danilo+Martins+Merlo+%F0%9F%91%8B;Estudante+de+Engenharia+da+Computa%C3%A7%C3%A3o+no+Inteli+%F0%9F%8E%93;Membro+de+Computa%C3%A7%C3%A3o+na+Equipe+de+Rob%C3%B3tica+ThundeRatz+%F0%9F%A4%96;Desenvolvedor+Full+Stack%2C+Sistemas+Embarcados+%26+IA+%F0%9F%9A%80" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3500&pause=1000&color=00F5D4&center=true&vCenter=true&width=780&lines=Ol%C3%A1!+Eu+sou+o+Danilo+Martins+Merlo+%F0%9F%91%8B;Estudante+de+Engenharia+de+Computa%C3%A7%C3%A3o+no+Inteli+%F0%9F%8E%93;Membro+de+Computa%C3%A7%C3%A3o+na+Equipe+de+Rob%C3%B3tica+ThundeRatz+%F0%9F%A4%96;Desenvolvedor+Full+Stack%2C+Sistemas+Embarcados+%26+IA+%F0%9F%9A%80" alt="Typing SVG" />
   </a>
 
   <br/>
@@ -33,15 +33,15 @@
 ```yaml
 nome: "Danilo Martins Merlo"
 localizacao: "São Paulo, SP - Brasil 🇧🇷"
-formacao: "Engenharia da Computação @ Inteli (Instituto de Tecnologia e Liderança)"
+formacao: "Engenharia de Computação @ Inteli (Instituto de Tecnologia e Liderança)"
 equipe_extensao: "Computação @ ThundeRatz (Equipe de Robótica Competitiva)"
 areas_de_foco:
   - "Sistemas Embarcados, Robótica Autônoma & IoT"
-  - "Engenharia de Software & Desenvolvimento Full Stack"
+  - "Engenharia de Computação & Desenvolvimento Full Stack"
   - "Inteligência Artificial, Ciência de Dados & Visão Computacional"
 ```
 
-Sou estudante de **Engenharia da Computação** no **Inteli**, onde desenvolvo soluções tecnológicas reais baseadas em projetos para grandes empresas e instituições. Além da graduação, faço parte da área de Computação da **[ThundeRatz](https://github.com/ThundeRatz)**, equipe de robótica competitiva na qual atuo no desenvolvimento de software embarcado, controle e inteligência para robôs autônomos.
+Sou estudante de **Engenharia de Computação** no **Inteli**, onde desenvolvo soluções tecnológicas reais baseadas em projetos para grandes empresas e instituições. Além da graduação, faço parte da área de Computação da **[ThundeRatz](https://github.com/ThundeRatz)**, equipe de robótica competitiva na qual atuo no desenvolvimento de software embarcado, controle e inteligência para robôs autônomos.
 
 Gosto de transitar entre o **baixo nível** (microcontroladores, firmware em C/C++, sistemas em tempo real) e o **alto nível** (arquitetura de aplicações Web, APIs escaláveis e modelos de Machine Learning / Visão Computacional).
 
@@ -121,7 +121,7 @@ Gosto de transitar entre o **baixo nível** (microcontroladores, firmware em C/C
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3 align="center">🌐 Engenharia de Software & IoT (Inteli)</h3>
+      <h3 align="center">🌐 Engenharia de Computação & IoT (Inteli)</h3>
       <p align="center">
         <a href="https://github.com/DaniloMartinsMerlo?tab=repositories" target="_blank">
           <img src="https://img.shields.io/badge/Inteli-Projetos%20Acad%C3%AAmicos-00F5D4?style=flat-square&logo=github&labelColor=0D1117" alt="Inteli" />
